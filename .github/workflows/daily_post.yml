@@ -29,7 +29,7 @@ jobs:
         run: ffmpeg -version | head -1
 
       - name: 패키지 설치
-        run: pip install anthropic Pillow requests
+        run: pip install -r requirements.txt
 
       - name: 자동 게시 실행
         env:

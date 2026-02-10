@@ -13,7 +13,11 @@ import hashlib
 import time
 import requests
 from datetime import datetime
+from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
+from dotenv import load_dotenv
+
+load_dotenv(Path(__file__).parent / ".env")
 
 
 # ═══════════════════════════════════════════
